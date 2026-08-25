@@ -1,25 +1,11 @@
 <div align="center">
-  <h1>InsightEngine</h1>
-  <p><strong>MBTI Personality Trait Classifier</strong></p>
-
+  <h1>MBTI Personality Trait Classifier</h1>
   <p>
-    <a href="#-features">Features</a> •
-    <a href="#-scientific-foundation--methodology">Methodology</a> •
-    <a href="#-quick-start">Quick Start</a> •
-    <a href="#-folder-structure">Structure</a>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/Status-Active-success.svg" alt="Status">
-    <img src="https://img.shields.io/badge/Client--Side-Inference-blue" alt="Client-Side">
-    <img src="https://img.shields.io/badge/Machine%20Learning-Logistic%20Regression-orange" alt="ML">
-    <img src="https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-Frontend-yellow" alt="Frontend">
+    
+https://github.com/user-attachments/assets/fa62eadf-9c81-49df-a419-e4e123e6fc81
+    
   </p>
 </div>
-
----
-
-> A robust, responsive, multi-page website built around an actual trained ML model (not a mockup, not fabricated numbers). Runs entirely client-side, ensuring user privacy and blazing-fast execution speeds without server latency.
 
 ## Features
 
@@ -27,10 +13,7 @@
 - **Leakage-Checked Foundation**: We discovered that 94.7% of raw dataset posts mention an MBTI type name outright. InsightEngine stripped these mentions to ensure realistic, honest baseline metrics.
 - **Client-Side Execution**: Designed for absolute privacy. The trained weights are loaded once upon accessing the site, and every single prediction is securely computed locally within your browser context.
 - **Multi-channel Features**: Evaluates TF-IDF word patterns alongside hand-curated psycholinguistic categories like causation, certainty, tentativeness, emotion, and social language.
-- **Responsive Design Structure**: 
-  - **Mobile** (<900px): Streamlined single-column layout matched with intuitive bottom tab navigation.
-  - **Tablet** (700–1050px): Balanced 2-column feature grids that adapt nicely to medium screens.
-  - **Desktop** (≥900px): Expansive top navbar, bold 2-column hero sections, and robust 3-column features maxed cleanly at 1180px for wide screens.
+- **Responsive Design Structure**
 
 ## Quick Start
 
@@ -85,13 +68,6 @@ insightengine-site/
     └── model_export.json     # The ACTUALLY TRADED model configuration JSON blob (TF-IDF vocab, 
                                 IDF weights, psycholinguistic lexicon variables, and LR coefficients)
 ```
-
-## Known Limitations & Disclaimers
-
-- `localStorage` dependency (which fully powers the History component) can occasionally be blocked within sandboxed embedded previews or extreme privacy configurations. It behaves flawlessly on conventional servers or globally hosted domains.
-- **Crucial Disclaimer**: This repository acts as an academic, educational, and research execution project. The generated personality predictions serve solely as *statistical estimates* leveraging a conventional machine learning framework; they are strictly **not** intended to replace or represent true clinical or psychological assessments.
-
-<br />
 
 <div align="center">
   <p><i>Crafted with precision for honest machine learning demonstrations.</i></p>

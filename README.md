@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/brain.svg" alt="InsightEngine Logo" width="80" />
   <h1>InsightEngine</h1>
   <p><strong>MBTI Personality Trait Classifier</strong></p>
 
